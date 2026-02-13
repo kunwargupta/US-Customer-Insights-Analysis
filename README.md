@@ -1,4 +1,4 @@
-create a project and upload it to github and create readme file and mention this about project: # US Customer Insights Analysis
+# US Customer Insights Analysis
 
 ## Project Overview
 
@@ -171,9 +171,6 @@ This project reinforced several important lessons:
 
 ## Conclusion
 
-This analysis demonstrates how statistical techniques can be used to evaluate real-world business assumptions about customers. While demographic variables showed limited predictive power for spending behavior, the findings emphasize the importance of behavioral data for customer segmentation and strategy development.
-
-Overall, the project highlights the role of analytics in supporting informed, evidence-based decision-making.
 This analysis demonstrates how statistical techniques can be used to evaluate real-world business assumptions about customers. While demographic variables showed limited predictive power for spending behavior, the findings emphasize the importance of behavioral data for customer segmentation and strategy development.
 
 Overall, the project highlights the role of analytics in supporting informed, evidence-based decision-making.
